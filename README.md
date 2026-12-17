@@ -62,11 +62,11 @@ Gives management one trusted set of 14 KPIs, with every number traceable to the 
 ## 🖼️ Snapshots
 
 ### Excel Dashboard
-![Excel Dashboard - Overview](images/excel_dashboard_1.png)
-![Excel Dashboard - Details](images/excel_dashboard_2.png)
+![Excel Dashboard - 1](Excel%20Dashboard%20-%201.png)
+![Excel Dashboard - 2](Excel%20Dashboard%20-%202.png)
 
 ### Power BI Report
-![Power BI - Overview](images/powerbi_overview.png)
-![Power BI - Delivery](images/powerbi_delivery.png)
-![Power BI - Customer and Product](images/powerbi_customer_product.png)
-![Power BI - Finance and Service](images/powerbi_finance_service.png)
+![Power BI - Overview](Power%20BI%20-%20OVERVIEW.png)
+![Power BI - Delivery](Power%20BI%20-%20DELIVERY%20PERFORMANCE.png)
+![Power BI - Customer and Product](Power%20BI%20-%20CUSTOMER%20&%20PRODUCT.png)
+![Power BI - Finance and Service](Power%20BI%20-%20FINANCE%20&%20SERVICE%20PERFORMANCE.png)
