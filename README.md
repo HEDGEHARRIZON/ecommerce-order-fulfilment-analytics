@@ -68,5 +68,5 @@ Gives management one trusted set of 14 KPIs, with every number traceable to the 
 ### Power BI Report
 ![Power BI - Overview](Power%20BI%20-%20OVERVIEW.png)
 ![Power BI - Delivery](Power%20BI%20-%20DELIVERY%20PERFORMANCE.png)
-![Power BI - Customer and Product](Power%20BI%20-%20CUSTOMER%20%26%20PRODUCT.png)
-![Power BI - Finance and Service](Power%20BI%20-%20FINANCE%20&%20SERVICE%20PERFORMANCE.png)
+![Power BI - Customer and Product](powerbi_customer_product.png)
+![Power BI - Finance and Service](powerbi_finance_service.png)
