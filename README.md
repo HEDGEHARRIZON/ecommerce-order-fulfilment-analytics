@@ -62,11 +62,11 @@ Gives management one trusted set of 14 KPIs, with every number traceable to the 
 ## 🖼️ Snapshots
 
 ### Excel Dashboard
-![Excel Dashboard - 1](Excel%20Dashboard%20-%201.png)
-![Excel Dashboard - 2](Excel%20Dashboard%20-%202.png)
+![Excel Dashboard - 1](https://raw.githubusercontent.com/hariharan-reddy/ecommerce-order-fulfilment-analytics/main/Excel%20Dashboard%20-%201.png)
+![Excel Dashboard - 2](https://raw.githubusercontent.com/hariharan-reddy/ecommerce-order-fulfilment-analytics/main/Excel%20Dashboard%20-%202.png)
 
 ### Power BI Report
-![Power BI - Overview](Power%20BI%20-%20OVERVIEW.png)
-![Power BI - Delivery](Power%20BI%20-%20DELIVERY%20PERFORMANCE.png)
-![Power BI - Customer and Product](powerbi_customer_product.png)
-![Power BI - Finance and Service](powerbi_finance_service.png)
+![Power BI - Overview](https://raw.githubusercontent.com/hariharan-reddy/ecommerce-order-fulfilment-analytics/main/Power%20BI%20-%20OVERVIEW.png)
+![Power BI - Delivery Performance](https://raw.githubusercontent.com/hariharan-reddy/ecommerce-order-fulfilment-analytics/main/Power%20BI%20-%20DELIVERY%20PERFORMANCE.png)
+![Power BI - Customer & Product Performance](https://raw.githubusercontent.com/hariharan-reddy/ecommerce-order-fulfilment-analytics/main/Power%20BI%20-%20CUSTOMER%20%26%20PRODUCT%20PERFORMANCE.png)
+![Power BI - Finance & Service Performance](https://raw.githubusercontent.com/hariharan-reddy/ecommerce-order-fulfilment-analytics/main/Power%20BI%20-%20FINANCE%20%26%20SERVICE%20PERFORMANCE.png)
